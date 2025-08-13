@@ -1,5 +1,6 @@
 {
   "version": "20250514",
+  "configVersions": {"mvi_app_config.json": "20250715","mvifaq.json": "20250714","device_tsc_config.json": "20250710","mvdcontactslist.json": "20250712","mvd_appa_train_number.json": "20250711"},
   "configurations": [
     {
       "sub_version": "20230620",
@@ -2192,3 +2193,4 @@
   "enableGrayListCheck": true,
   "enableHotListCheck": false
 }
+
